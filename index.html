@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CoolLogo</title>
+<style>
+  :root {
+    --red: #ff0000;
+    --dark-red: #8b0000;
+    --pink: #f7dada;
+    --text-gray: #8a8a8a;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    line-height: 24px;
+    color: var(--text-gray);
+    background: #fff;
+  }
+
+  a { color: var(--red); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .container {
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  header { height: 52px; background: #fff; }
+  header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+  }
+  .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--dark-red);
+    letter-spacing: -0.5px;
+  }
+  .logo span { color: var(--pink); }
+  nav a { margin-left: 36px; font-size: 12px; }
+
+  .banner {
+    background: var(--red);
+    height: 103px;
+    display: flex;
+    align-items: center;
+  }
+  .banner h1 {
+    margin: 0;
+    color: #fff;
+    font-size: 32px;
+    font-weight: bold;
+  }
+
+  .main {
+    display: flex;
+    gap: 50px;
+    padding: 20px 0 30px;
+  }
+  .sidebar { width: 190px; padding-left: 12px; flex-shrink: 0; }
+  .sidebar h3 {
+    margin: 4px 0 18px;
+    font-size: 14px;
+    color: var(--dark-red);
+  }
+  .sidebar a { display: block; line-height: 24.7px; }
+
+  .content { flex: 1; }
+  .content .btn {
+    display: inline-block;
+    font-size: 16px;
+    font-weight: bold;
+    color: #000;
+    background: #eee;
+    border: 1px solid #bbb;
+    padding: 2px 3px;
+    margin-bottom: 40px;
+    cursor: pointer;
+  }
+  .content h2 {
+    margin: 14px 0 12px;
+    font-size: 18px;
+    color: var(--dark-red);
+    line-height: 26px;
+  }
+  .content p { margin: 0 0 12px; }
+
+  footer {
+    background: var(--pink);
+    padding: 34px 0 40px;
+  }
+  footer .cols {
+    display: flex;
+    gap: 48px;
+    padding: 0 28px;
+  }
+  footer .col { flex: 1; }
+  footer h2 {
+    margin: 0 0 14px;
+    font-size: 18px;
+    color: var(--dark-red);
+  }
+  footer p {
+    margin: 0;
+    color: var(--red);
+    text-align: justify;
+  }
+
+  @media (max-width: 720px) {
+    .main { flex-direction: column; gap: 20px; }
+    .sidebar { width: 100%; }
+    footer .cols { flex-direction: column; gap: 24px; }
+    nav a { margin-left: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="logo">Cool<span>Logo</span></div>
+    <nav>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+      <a href="#">FAQ</a>
+      <a href="#">Help</a>
+    </nav>
+  </div>
+</header>
+
+<section class="banner">
+  <div class="container">
+    <h1>Heading</h1>
+  </div>
+</section>
+
+<div class="container main">
+  <aside class="sidebar">
+    <h3>Left heading</h3>
+    <a href="#">Link 1</a>
+    <a href="#">Link 2</a>
+    <a href="#">Link 3</a>
+    <a href="#">Link 4</a>
+    <a href="#">Link 5</a>
+  </aside>
+
+  <main class="content">
+    <span class="btn">View Template Source Code</span>
+
+    <p>You will not be punished for your anger, you will be punished by your anger. If the facts don't fit the theory, change the facts. The smaller your reality, the more convinced you are that you know everything. The smaller your reality, the more convinced you are that you know everything.</p>
+
+    <h2>Heading</h2>
+    <p>The most important moment of your life is now. The most important person in your life is the one you are with now, and the most important activity in your life is the one you are involved with now. The smaller your reality, the more convinced you are that you know everything.</p>
+
+    <h2>Heading</h2>
+    <p>The most important moment of your life is now. The most important person in your life is the one you are with now, and the most important activity in your life is the one you are involved with now.</p>
+
+    <h2>Heading</h2>
+    <p>The most important moment of your life is now. The most important person in your life is the one you are with now, and the most important activity in your life is the one you are involved with now. Peace comes from within. Do not seek it without. The smaller your reality, the more convinced you are that you know everything. This, too, will pass. This, too, will pass.</p>
+  </main>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="cols">
+      <div class="col">
+        <h2>Heading</h2>
+        <p>This, too, will pass. If the facts don't fit the theory, change the facts.</p>
+      </div>
+      <div class="col">
+        <h2>Heading</h2>
+        <p>This, too, will pass. The past has no power over the present moment.</p>
+      </div>
+      <div class="col">
+        <h2>Heading</h2>
+        <p>This, too, will pass. Peace comes from within. Do not seek it without.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
